@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Usuário</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Cadastro de Usuário</h1>
+    <form id="registration-form" novalidate>
+      <div class="form-grid">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" autocomplete="name" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+
+        <label for="telefone">Telefone</label>
+        <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(00) 00000-0000">
+
+        <label for="cep">CEP</label>
+        <input type="text" id="cep" name="cep" autocomplete="postal-code" placeholder="00000-000" required>
+
+        <label for="logradouro">Logradouro</label>
+        <input type="text" id="logradouro" name="logradouro" autocomplete="address-line1">
+
+        <label for="numero">Numero</label>
+        <input type="text" id="numero" name="numero" autocomplete="numero" required>
+
+        <label for="bairro">Bairro</label>
+        <input type="text" id="bairro" name="bairro" autocomplete="address-line2">
+
+        <label for="cidade">Cidade</label>
+        <input type="text" id="cidade" name="cidade" autocomplete="address-level2">
+
+        <label for="estado">Estado</label>
+        <input type="text" id="estado" name="estado" autocomplete="address-level1">
+      </div>
+
+      <div class="actions">
+        <button type="submit">Salvar</button>
+        <button type="button" id="limpar-storage">Limpar Dados Salvos</button>
+      </div>
+
+      <p class="feedback" aria-live="polite" id="feedback"></p>
+    </form>
+  </main>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>
